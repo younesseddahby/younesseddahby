@@ -1,10 +1,8 @@
 <div align="center">
 
-# Youness <span style="color:#F59E0B">Eddahby</span>
+<img src="banner.svg" alt="I build my own universe — animated solar system" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F59E0B&center=true&vCenter=true&width=620&lines=I+build+products+I+actually+use;Rust+%26+Tauri+%7C+Flutter+%7C+React;SAWL+%7C+Nur+Quran+%7C+Faktoura+%7C+To+Do;Free+Quran+apps%2C+forever" alt="Typing animation" />
-
-**Then I ship them. No pitch decks. No promises.**
 
 </div>
 
