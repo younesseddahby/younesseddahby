@@ -85,6 +85,49 @@
   <text x="600" y="140" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#f0f6fc" text-anchor="middle">I build my own universe<tspan fill="#f59e0b">.</tspan></text>
   <text x="600" y="180" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8d96a3" text-anchor="middle">SAWL · Nur Quran · Faktoura · To Do · Al Quran Web · Skyward</text>
 
+  <!-- tilted elliptical orbit rings, big -->
+  <ellipse cx="600" cy="430" rx="170" ry="56" fill="none" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.5"/>
+  <ellipse cx="600" cy="430" rx="250" ry="82" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <ellipse cx="600" cy="430" rx="330" ry="108" fill="none" stroke="#21262d" stroke-width="1.5"/>
+
+  <!-- FAR planets (behind the sun): visible on the top/far half of each orbit -->
+  <g>
+    <animateMotion dur="16s" repeatCount="indefinite" path="M 430,430 a 170,56 0 1,0 340,0 a 170,56 0 1,0 -340,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
+    <circle r="14" fill="url(#gViolet)"/>
+    <text x="20" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">SAWL</text>
+  </g>
+  <g>
+    <animateMotion dur="20s" begin="-10s" repeatCount="indefinite" path="M 430,430 a 170,56 0 1,0 340,0 a 170,56 0 1,0 -340,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="20s" begin="-10s" repeatCount="indefinite"/>
+    <circle r="11" fill="url(#gTeal)"/>
+    <text x="17" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Nur Quran</text>
+  </g>
+  <g>
+    <animateMotion dur="28s" repeatCount="indefinite" path="M 350,430 a 250,82 0 1,0 500,0 a 250,82 0 1,0 -500,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="28s" repeatCount="indefinite"/>
+    <circle r="12" fill="url(#gGreen)"/>
+    <text x="18" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Faktoura</text>
+  </g>
+  <g>
+    <animateMotion dur="34s" begin="-17s" repeatCount="indefinite" path="M 350,430 a 250,82 0 1,0 500,0 a 250,82 0 1,0 -500,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="34s" begin="-17s" repeatCount="indefinite"/>
+    <circle r="10" fill="url(#gBlue)"/>
+    <text x="16" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">To Do</text>
+  </g>
+  <g>
+    <animateMotion dur="44s" repeatCount="indefinite" path="M 270,430 a 330,108 0 1,0 660,0 a 330,108 0 1,0 -660,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="44s" repeatCount="indefinite"/>
+    <circle r="11" fill="url(#gPink)"/>
+    <text x="17" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Al Quran Web</text>
+  </g>
+  <g>
+    <animateMotion dur="52s" begin="-26s" repeatCount="indefinite" path="M 270,430 a 330,108 0 1,0 660,0 a 330,108 0 1,0 -660,0"/>
+    <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="52s" begin="-26s" repeatCount="indefinite"/>
+    <circle r="9" fill="url(#gAmber)"/>
+    <text x="15" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Skyward</text>
+  </g>
+
   <!-- sun glow (pulsing) + sun, big and centered -->
   <circle cx="600" cy="430" r="210" fill="url(#glow)">
     <animate attributeName="opacity" values="0.7;1;0.7" dur="4s" repeatCount="indefinite"/>
@@ -92,37 +135,41 @@
   <circle cx="600" cy="430" r="80" fill="url(#sun)"/>
   <circle cx="600" cy="430" r="80" fill="none" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="1.5"/>
 
-  <!-- tilted elliptical orbit rings, big -->
-  <ellipse cx="600" cy="430" rx="170" ry="56" fill="none" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="1.5"/>
-  <ellipse cx="600" cy="430" rx="250" ry="82" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 6"/>
-  <ellipse cx="600" cy="430" rx="330" ry="108" fill="none" stroke="#21262d" stroke-width="1.5"/>
-
-  <!-- planets orbiting on tilted elliptical paths (3D) -->
-  <!-- inner ellipse rx=170 ry=56 -->
+  <!-- NEAR planets (in front of the sun): visible on the bottom/near half of each orbit -->
   <g>
     <animateMotion dur="16s" repeatCount="indefinite" path="M 430,430 a 170,56 0 1,0 340,0 a 170,56 0 1,0 -340,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="16s" repeatCount="indefinite"/>
     <circle r="14" fill="url(#gViolet)"/>
+    <text x="20" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">SAWL</text>
   </g>
   <g>
     <animateMotion dur="20s" begin="-10s" repeatCount="indefinite" path="M 430,430 a 170,56 0 1,0 340,0 a 170,56 0 1,0 -340,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="20s" begin="-10s" repeatCount="indefinite"/>
     <circle r="11" fill="url(#gTeal)"/>
+    <text x="17" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Nur Quran</text>
   </g>
-  <!-- middle ellipse rx=250 ry=82 -->
   <g>
     <animateMotion dur="28s" repeatCount="indefinite" path="M 350,430 a 250,82 0 1,0 500,0 a 250,82 0 1,0 -500,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="28s" repeatCount="indefinite"/>
     <circle r="12" fill="url(#gGreen)"/>
+    <text x="18" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Faktoura</text>
   </g>
   <g>
     <animateMotion dur="34s" begin="-17s" repeatCount="indefinite" path="M 350,430 a 250,82 0 1,0 500,0 a 250,82 0 1,0 -500,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="34s" begin="-17s" repeatCount="indefinite"/>
     <circle r="10" fill="url(#gBlue)"/>
+    <text x="16" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">To Do</text>
   </g>
-  <!-- outer ellipse rx=330 ry=108 -->
   <g>
     <animateMotion dur="44s" repeatCount="indefinite" path="M 270,430 a 330,108 0 1,0 660,0 a 330,108 0 1,0 -660,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="44s" repeatCount="indefinite"/>
     <circle r="11" fill="url(#gPink)"/>
+    <text x="17" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Al Quran Web</text>
   </g>
   <g>
     <animateMotion dur="52s" begin="-26s" repeatCount="indefinite" path="M 270,430 a 330,108 0 1,0 660,0 a 330,108 0 1,0 -660,0"/>
+    <animate attributeName="opacity" values="0;1" keyTimes="0;0.5" calcMode="discrete" dur="52s" begin="-26s" repeatCount="indefinite"/>
     <circle r="9" fill="url(#gAmber)"/>
+    <text x="15" y="5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc" stroke="#0d1117" stroke-width="4" paint-order="stroke">Skyward</text>
   </g>
 </svg>
