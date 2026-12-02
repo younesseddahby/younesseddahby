@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250">
+  <defs>
+    <linearGradient id="win" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="796" height="246" rx="12" fill="url(#win)" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- title bar -->
+  <circle cx="28" cy="26" r="7" fill="#ff5f56"/>
+  <circle cx="52" cy="26" r="7" fill="#ffbd2e"/>
+  <circle cx="76" cy="26" r="7" fill="#27c93f"/>
+  <text x="400" y="31" font-family="'JetBrains Mono', 'Fira Code', Menlo, monospace" font-size="13" fill="#8d96a3" text-anchor="middle">youness@arch: ~/universe</text>
+  <line x1="2" y1="48" x2="798" y2="48" stroke="#30363d" stroke-width="1"/>
+
+  <!-- terminal lines -->
+  <g font-family="'JetBrains Mono', 'Fira Code', Menlo, monospace" font-size="16">
+    <text x="28" y="84" fill="#27c93f">➜ <tspan fill="#f59e0b">~</tspan> <tspan fill="#e6edf3">whoami</tspan></text>
+    <text x="28" y="112" fill="#c9d1d9">youness eddahby</text>
+
+    <text x="28" y="148" fill="#27c93f">➜ <tspan fill="#f59e0b">~</tspan> <tspan fill="#e6edf3">ls ~/universe</tspan></text>
+    <text x="28" y="176" fill="#f59e0b">SAWL  Nur-Quran  Faktoura  To-Do  Al-Quran-Web  Skyward</text>
+
+    <text x="28" y="212" fill="#27c93f">➜ <tspan fill="#f59e0b">~</tspan> <tspan fill="#e6edf3">cat mission.txt</tspan></text>
+    <text x="28" y="240" fill="#c9d1d9">I build my own universe.
+      <tspan fill="#f59e0b">█<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+    </text>
+  </g>
+</svg>

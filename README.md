@@ -57,7 +57,19 @@
 
 <img src="https://raw.githubusercontent.com/younesseddahby/younesseddahby/output/github-snake-dark.svg" alt="GitHub contribution snake" />
 
-<br>
+</div>
+
+---
+
+<div align="center">
+
+<img src="terminal.svg" alt="Terminal: whoami, ls ~/universe, cat mission.txt" width="800" />
+
+</div>
+
+---
+
+<div align="center">
 
 <a href="https://instagram.com/eddahby.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://linkedin.com/in/younesseddahby"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
