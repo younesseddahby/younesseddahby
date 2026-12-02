@@ -1,102 +1,90 @@
 <div align="center">
 
-# 👋 Hey, I'm Youness Eddahby
+# Youness Eddahby
 
-### 💻 Developer • 🤖 AI Explorer • 🎨 UI Builder • 🚀 Lifelong Learner
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=550&lines=Computer+Science+Student;I+build+products+I+actually+use;Rust+%26+Tauri+%7C+Flutter+%7C+React;Quran+apps%2C+free+forever" alt="Typing" />
 
-<p>
+**Final-year Computer Science student — I design, build, and ship real products.**
 
-  <a href="https://linkedin.com/in/younesseddahby"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-eddahby.dev-9A6B00?style=for-the-badge&logo=google-chrome&logoColor=white)](https://www.eddahby.dev)
+[![Email](https://img.shields.io/badge/Email-youness@eddahby.dev-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:youness@eddahby.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/younesseddahby)
 
 </div>
 
-🌐 Connect With Me
+---
 
-<p>
+## 👤 About
 
-<a href="https://instagram.com/eddahby.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://linkedin.com/in/younesseddahby"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://pinterest.com/younesseddahby"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"></a>
-<a href="https://reddit.com/user/youness_eddahby"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
-<a href="https://x.com/YounessEddahby"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-<a href="https://youtube.com/@Youss-Tech"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="mailto:youness@eddahby.dev"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+- 🎓 **Licence d'Excellence in Applied Computer Science for Management** — Université Moulay Ismaïl, Errachidia. Graduating 2027.
+- 🛠️ I build my own products and ship them — social, Quran, invoicing, weather, desktop.
+- 🦀 Currently deep into **Rust** and **Tauri**.
+- 🌍 **Tamazight** · **العربية** · **English** · **Français**
 
 ---
 
+## 🛠️ Tech Stack
+
+<div align="center">
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **SAWL** | A social platform where no one controls you. Posts, reactions, comments, video. | [Live](https://sawl.eddahby.me) |
+| **Nur Quran** | Offline Quran app — Hafs & Warsh, search, bookmarks, dark mode. Free forever. | [Google Play](https://play.google.com/store/apps/details?id=com.eddahby.quran) · [Source](https://github.com/younesseddahby/nurquran-flutter) |
+| **Faktoura** | Invoicing for Moroccan businesses — quotes, invoices, WhatsApp reminders. | [Live](https://faktoura.eddahby.me) |
+| **Al Quran Web** | Read and listen to the Quran on the web. | [Live](https://al-quran.site) |
+| **To Do** | A fast, focused to-do app for Linux, Windows & macOS. Built with Rust + Tauri. | [Source](https://github.com/younesseddahby/ToDo-APP) · [Releases](https://github.com/younesseddahby/ToDo-APP/releases) |
+| **Skyward Weather** | Weather, done simply. | [Live](https://skyward-kappa.vercel.app) |
+| **Portfolio** | My home on the web. | [Live](https://www.eddahby.dev) |
+
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
+
 <img src="https://github-readme-stats.shion.dev/api?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" alt="Top languages" />
 <br>
 <img src="https://streak-stats.demolab.com/?user=younesseddahby&theme=onedark&hide_border=false" alt="GitHub streak" />
+
 </div>
 
 ---
 
-## 🌟 Featured Project — Nur Quran
+## 🌐 Connect With Me
 
 <div align="center">
 
-# نور قرآن 📖
-
-### **Offline Quran App | القرآن الكريم دون نت**
+<a href="https://instagram.com/eddahby.dev"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://linkedin.com/in/younesseddahby"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://x.com/YounessEddahby"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://youtube.com/@Youss-Tech"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://reddit.com/user/youness_eddahby"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"></a>
+<a href="https://pinterest.com/younesseddahby"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"></a>
+<a href="mailto:youness@eddahby.dev"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
 </div>
-
-**Nur Quran** is a simple, fast, and offline Quran application designed to make reading the Holy Quran accessible anytime and anywhere — without requiring an internet connection.
-
-**نور قرآن** هو تطبيق بسيط وسريع لقراءة القرآن الكريم في أي وقت وأي مكان بدون الحاجة إلى الإنترنت.
-
-### ✨ Highlights
-
-- 📖 **Offline reading** — Read the Quran without internet
-- 🔎 **Fast search** — Search by Surah name, number, or Arabic text
-- ⚡ **Smooth performance** — Fast startup and navigation
-- 🌙 **Dark mode** — Comfortable reading at night
-- 📱 **Clean interface** — Simple and focused reading experience
-- 🔖 **Easy navigation** — Quickly access Surahs and reading progress
-- 🕌 **Lightweight** — Designed for a smooth experience
-
-### 🆕 What's New
-
-- Improved search for Surahs and verses
-- Faster startup and smoother navigation
-- Cleaner and more comfortable reading interface
-- Improved dark mode contrast
-- General performance, accuracy, and stability improvements
-
-### 🧰 Built With
-
-`React` · `Capacitor` · `Android`
-
-<div align="center">
-<a href="https://play.google.com/store/apps/details?id=com.eddahby.quran"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play" width="200"></a>
-<br><br>
-<a href="https://github.com/younesseddahby/nurquranapp"><img src="https://img.shields.io/badge/View%20Source-GitHub-181717?style=for-the-badge&logo=github" alt="View source"></a>
-</div>
-
-> ⭐ If you like Nur Quran, consider rating it on Google Play.
-
----
-
-## 📈 Top Contributed Repositories
-
-<div align="center">
-<img src="https://github-contributor-stats.vercel.app/api?username=younesseddahby&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
-</div>
-
----
-
-## ☕ Support My Work
-
-If you enjoy my projects and would like to support what I build:
-
-<a href="https://paypal.me/YounessEddahby"><img src="https://img.shields.io/badge/Support%20me%20via%20PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal"></a>
 
 ---
 
@@ -110,7 +98,7 @@ If you enjoy my projects and would like to support what I build:
 
 <div align="center">
 
-### 🔥 Keep coding. Keep learning. Keep building.
+### Keep coding. Keep learning. Keep building.
 
 <img src="https://komarev.com/ghpvc/?username=younesseddahby&icon=2&color=0" alt="Profile views">
 
