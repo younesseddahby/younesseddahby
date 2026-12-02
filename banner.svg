@@ -29,6 +29,7 @@
       <stop offset="0%" stop-color="#bbf7d0"/>
       <stop offset="45%" stop-color="#22c55e"/>
       <stop offset="100%" stop-color="#14532d"/>
+      
     </radialGradient>
     <radialGradient id="gBlue" cx="35%" cy="32%" r="75%">
       <stop offset="0%" stop-color="#bfdbfe"/>
