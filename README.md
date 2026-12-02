@@ -1,51 +1,63 @@
 <div align="center">
 
-# Youness Eddahby
+# Youness <span style="color:#F59E0B">Eddahby</span>
 
-**I build products I actually use — and I ship them.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F59E0B&center=true&vCenter=true&width=620&lines=I+build+products+I+actually+use;Rust+%26+Tauri+%7C+Flutter+%7C+React;SAWL+%7C+Nur+Quran+%7C+Faktoura+%7C+To+Do;Free+Quran+apps%2C+forever" alt="Typing animation" />
 
-[Portfolio](https://www.eddahby.dev) · [Email](mailto:youness@eddahby.dev) · [LinkedIn](https://linkedin.com/in/younesseddahby)
+**Then I ship them. No pitch decks. No promises.**
 
 </div>
 
 ---
 
-### SAWL
-A social platform where no one controls you. Posts, reactions, comments, video.
-→ [sawl.eddahby.me](https://sawl.eddahby.me)
+<div align="center">
 
-### Nur Quran
-Offline Quran app. Hafs & Warsh, search, bookmarks, dark mode. Free forever.
-→ [Google Play](https://play.google.com/store/apps/details?id=com.eddahby.quran) · [Source](https://github.com/younesseddahby/nurquran-flutter)
+### Tech Stack
 
-### Faktoura
-Invoicing for Moroccan businesses. Quotes, invoices, WhatsApp reminders.
-→ [faktoura.eddahby.me](https://faktoura.eddahby.me)
+<img src="https://skillicons.dev/icons?i=rust,tauri,flutter,dart,ts,js,react,nextjs,nodejs,postgres,supabase,linux,git&theme=dark" alt="Tech stack" />
 
-### Al Quran Web
-Read and listen to the Quran on the web.
-→ [al-quran.site](https://al-quran.site)
-
-### To Do
-A fast, focused to-do app for Linux, Windows & macOS. Rust + Tauri.
-→ [Source](https://github.com/younesseddahby/ToDo-APP) · [Releases](https://github.com/younesseddahby/ToDo-APP/releases)
-
-### Skyward Weather
-Weather, done simply.
-→ [skyward-kappa.vercel.app](https://skyward-kappa.vercel.app)
+</div>
 
 ---
 
 <div align="center">
 
-Rust · Tauri · Flutter · React · TypeScript · Node.js · PostgreSQL · Supabase
-
-<br>
+### GitHub Stats
 
 <img src="https://github-readme-stats.shion.dev/api?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" alt="Top languages" />
 <br>
 <img src="https://streak-stats.demolab.com/?user=younesseddahby&theme=onedark&hide_border=false" alt="GitHub streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### What I Built
+
+**[SAWL](https://sawl.eddahby.me)** · social platform — where no one controls you
+<br>
+**[Nur Quran](https://play.google.com/store/apps/details?id=com.eddahby.quran)** · offline Quran — free forever · [Source](https://github.com/younesseddahby/nurquran-flutter)
+<br>
+**[Faktoura](https://faktoura.eddahby.me)** · invoicing for Moroccan businesses
+<br>
+**[To Do](https://github.com/younesseddahby/ToDo-APP)** · fast to-do app, Rust + Tauri · [Releases](https://github.com/younesseddahby/ToDo-APP/releases)
+<br>
+**[Al Quran Web](https://al-quran.site)** · Quran on the web
+<br>
+**[Skyward Weather](https://skyward-kappa.vercel.app)** · weather, done simply
+
+</div>
+
+---
+
+<div align="center">
+
+### Contribution Snake
+
+<img src="https://raw.githubusercontent.com/younesseddahby/younesseddahby/output/github-snake-dark.svg" alt="GitHub contribution snake" />
 
 <br>
 
@@ -57,9 +69,7 @@ Rust · Tauri · Flutter · React · TypeScript · Node.js · PostgreSQL · Supa
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/younesseddahby/younesseddahby/output/github-snake-dark.svg" alt="GitHub contribution snake" />
-
-<br>
+Keep coding. Keep learning. Keep building.
 
 <img src="https://komarev.com/ghpvc/?username=younesseddahby&icon=2&color=0" alt="Profile views">
 
