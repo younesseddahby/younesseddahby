@@ -22,8 +22,8 @@
 
 ### GitHub Stats
 
-<img src="https://github-readme-stats.shion.dev/api?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true" height="180" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=younesseddahby&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" alt="Top languages" />
 <br>
 <img src="https://streak-stats.demolab.com/?user=younesseddahby&theme=onedark&hide_border=false" alt="GitHub streak" />
 
